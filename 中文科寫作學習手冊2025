@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>📘 中文科寫作學習手冊｜2025年DSE中文卷二Q3G〈為不完美添色彩〉上品範文及解析</title>
+  <style>
+    :root{
+      --yellow:#f7c843;
+      --purple:#7d5bd4;
+      --green:#35a26b;
+      --pink:#ff75a0;
+      --blue:#3b82f6;
+      --red:#ef4444;
+      --text:#222;
+      --muted:#666;
+      --bg:#fff;
+      --card:#fafafa;
+      --border:#e5e7eb;
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans","PingFang HK","Microsoft JhengHei","Microsoft YaHei",sans-serif;line-height:1.7;}
+    .container{max-width:960px;margin:0 auto;padding:28px;}
+    h1,h2,h3,h4{line-height:1.35;margin:0 0 14px;}
+    h1{font-size:28px;margin-bottom:18px;}
+    h2{font-size:22px;margin-top:26px;}
+    h3{font-size:18px;margin-top:22px;color:var(--muted);}
+    p{margin:10px 0;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;margin:16px 0;}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px;}
+    @media(min-width:860px){.grid{grid-template-columns:1fr 1fr;}}
+    .badge{display:inline-block;font-size:12px;border-radius:999px;padding:4px 10px;margin-right:8px;background:#eef2ff;color:#3730a3;border:1px dashed #c7c9ff;}
+    .hr{border:none;border-top:1px solid var(--border);margin:22px 0;}
+    .lead{font-size:15px;color:#444;}
+    .muted{color:var(--muted);}
+    /* 色彩標示系統：同時保留 emoji 並以背景高亮輔助閱讀 */
+    .mk{padding:0 4px;border-radius:6px;}
+    .mk-yellow{background:rgba(247,200,67,.18);box-shadow:0 0 0 1px rgba(247,200,67,.35) inset;}
+    .mk-purple{background:rgba(125,91,212,.14);box-shadow:0 0 0 1px rgba(125,91,212,.35) inset;}
+    .mk-green{background:rgba(53,162,107,.14);box-shadow:0 0 0 1px rgba(53,162,107,.35) inset;}
+    .mk-pink{background:rgba(255,117,160,.14);box-shadow:0 0 0 1px rgba(255,117,160,.35) inset;}
+    .mk-blue{background:rgba(59,130,246,.14);box-shadow:0 0 0 1px rgba(59,130,246,.35) inset;}
+    .mk-red{background:rgba(239,68,68,.14);box-shadow:0 0 0 1px rgba(239,68,68,.35) inset;}
+    .mono{font-family:"SF Mono","JetBrains Mono","Consolas","Menlo",monospace;font-size:13px;}
+    ul,ol{margin:10px 0 10px 20px;}
+    li{margin:6px 0;}
+    strong.label{font-weight:600;margin-right:6px;}
+    table{width:100%;border-collapse:collapse;border:1px solid var(--border);margin:14px 0;border-radius:10px;overflow:hidden;}
+    th,td{border-bottom:1px solid var(--border);padding:10px 10px;text-align:left;vertical-align:top;}
+    th{background:#f6f7fb;font-weight:600;}
+    blockquote{border-left:4px solid #dbeafe;padding-left:12px;color:#334155;margin:12px 0;}
+    .kicker{font-size:13px;color:#555;margin-bottom:8px;}
+    .tagline{font-size:14px;color:#374151;margin:10px 0;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📘 文憑試中文寫作學習手冊</h1>
+    <h2>2025年DSE卷二Q3G〈為不完美添色彩〉上品範文及解析</h2>
+    <p class="tagline">本手冊以「中文科寫作及評估專家」視角設計，提供上品範文、段落技巧分析、精華句段、考評準則解說、專家評述與「範文引路」四步法教學。</p>
+    <div class="hr"></div>
+
+    <div class="card">
+      <h2>🎨 一、範文示例（上品篇｜色彩標示版）</h2>
+      <p class="kicker">色彩標示系統：🟡點題字眼｜🟣比喻說理/對比｜🟢結構安排｜🌸切題闡析｜🔵首尾呼應｜🔴延伸所感</p>
+
+      <h3>首段：社會與成長背景鋪墊</h3>
+      <p>
+        <span class="mk mk-green">🟢</span><span class="mk mk-yellow">🟡</span>在奉行優績主義的社會裡，凡事皆有刻度與排名；自幼，父母教我「一百分」才算優等，人生理應向著「完美」直行。<span class="mk mk-pink">🌸</span>我將標準一寸寸抬高，把瑕疵視為失敗，把遲疑視為懈怠。久而久之，<span class="mk mk-purple">🟣精神自囚</span>的日常悄然築成：作業未盡完美便自責，計劃稍有差池即焦慮，連休息也要「達標」。我用力把世界擦得通透明亮，卻忽然發現——灰暗不是灰塵，而是心牆投下的影子。<span class="mk mk-red">🔴</span>這樣的高壓標準，讓我在無形牢籠裡踱步，尋不著出口，更看不見色彩。
+      </p>
+
+      <h3>第二段：核心意象建立（烏黑陶瓷碗）</h3>
+      <p>
+        工作後的深夜，我例行把客廳抹到一塵不染，才肯坐下。目光落在電視旁的透明櫃裡，那只烏黑陶瓷碗安靜如常。它的黑，像能吞沒壞心情的黑洞；它的弧，恰到好處；它的面，光滑無瑕。<span class="mk mk-pink">🌸</span>我把它視作完美的標尺，時時以之自勉。<span class="mk mk-purple">🟣</span>每一次注視，都像在對自己說：要像它一樣，不容裂痕，不留缺口。<span class="mk mk-blue">🔵</span>然而，越是無暇的外觀，越把我的心照得單調無色。
+      </p>
+
+      <h3>第三段：迷宮意象對比加深窒息感</h3>
+      <p>
+        <span class="mk mk-purple">🟣</span>我把生活走成一座已知路線的迷宮：起床、通勤、清單、檢核，循環往復；飲食要健康，作息要規律，工作要滴水不漏。父母替我規劃的「完美人生」，像層層疊升的樓梯，看似上行，卻在高處迷茫。<span class="mk mk-pink">🌸</span>我以為那是安全，卻不知安全也會滯色。當我用完美丈量呼吸，呼吸就失去彈性。
+      </p>
+
+      <h3>第四段：事件轉折（完美崩壞）</h3>
+      <p>
+        休假日，朋友來家中小聚，笑語交錯，酒意正濃。忽然，一位朋友起身取遙控器，手臂一掃——「啪」的一聲，烏黑陶瓷碗碎成數十片。電光火石間，我目睹心愛之物崩解；他連聲道歉，我無意追究，只能用布把碎片一片片包起。<span class="mk mk-purple">🟣</span>奇異的是，破裂的邊緣在燈下折射出細碎星芒，我的心裡也有某種僵硬的東西，同時鬆動。<span class="mk mk-green">🟢</span>這是轉折，亦是呼吸回來的第一刻。
+      </p>
+
+      <h3>第五段：金繼美學啟發（理念轉化）</h3>
+      <p>
+        數日後，我仍不願丟棄碎片。朋友送我一張美術館門票，展名——「裂處逢生」。展廳裡，陳列著一件件曾破碎的陶瓷，<span class="mk mk-purple">🟣</span>裂痕被金色線條勾勒，像涓流，像閃電，像走過黑夜的光路。導賞員說：「這些作品以金粉混合黏合劑修補裂處，傷痕不再遮掩，而是成為獨一無二的紋理。」<span class="mk mk-pink">🌸</span>我忽然理解：不完美不是缺陷的同義詞，而是歷史的證據，是生命的圖譜。<span class="mk mk-red">🔴</span>或許，色彩恰恰誕生於裂縫。
+      </p>
+
+      <h3>第六段：行動與感受（為不完美添色彩的核心過程）</h3>
+      <p>
+        回到家，我取出那只碗的碎片，細心黏合，於裂處以金粉調膠勾線。金線在陽光下蜿蜒生長，像把沉默的黑，慢慢染出層次。<span class="mk mk-purple">🟣</span>我指尖所觸，不僅是陶瓷，也是自己引以為傲的標準瓦解後的再建。<span class="mk mk-pink">🌸</span>滿足來得陌生而澄明：不是完成艱難項目後的解脫，而是放下完美枷鎖後的暢快。<span class="mk mk-yellow">🟡</span>那一刻，我真正做到了——為不完美添色彩。
+      </p>
+
+      <h3>第七段：反思（價值重估）</h3>
+      <p>
+        我曾為了分數與晉升，鍾情於「無瑕」二字；也曾把父母的期待當作唯一的航線。<span class="mk mk-purple">🟣</span>如今，我在金線與裂痕之間，看見另一種坐標：<span class="mk mk-pink">🌸</span>「完整」不等於「圓滿」，「破碎」也不必等於「終局」。那些被忽略的微小失誤、延誤與偏差，或許正是生命長出質感的地方。當我不再把自己困在迷宮的路徑圖裡，牆上便生出窗口，風也進來了。
+      </p>
+
+      <h3>第八段：主題深化與對比回扣</h3>
+      <p>
+        <span class="mk mk-purple">🟣</span>烏黑與金色形成鮮明對比：前者是靜止的完美，後者是行進的故事。<span class="mk mk-pink">🌸</span>「遮蔽」與「彰顯」的修復理念，折射出我對人生秩序的重思——我不再以「無瑕」作為唯一標準，而是允許裂痕被命名、被看見。<span class="mk mk-red">🔴</span>接納之後的堅持，才是自律的更高形式。
+      </p>
+
+      <h3>第九段：總結與首尾呼應</h3>
+      <p>
+        我捧起被金線點染的烏黑陶瓷碗，第一次從不完美之處，體會到美好。<span class="mk mk-yellow">🟡</span>原來，色彩不在完美的外殼，而在歷程的紋理。<span class="mk mk-blue">🔵</span>在奉行優績的世界裡，人仍可保有為不完美添上色彩的權利：<span class="mk mk-pink">🌸</span>轉換心境，讓瑕疵說話，讓裂縫發光；萬事萬物皆有其可貴，只要願意——不完美，亦能成為獨特的光譜。<span class="mk mk-blue">🔵</span>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>📚 二、學習手冊內容</h2>
+
+      <h3>1. 段落分析與技巧歸納（依色彩標示）</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>段落</th>
+            <th>手法標示</th>
+            <th>技巧解說</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>首段</td>
+            <td>🟢 🟡 🌸 🔴</td>
+            <td><strong class="label">雙重點題:</strong>社會風氣與個人困境並置；以「精神自囚」強化張力，為轉折預埋情緒基底。</td>
+          </tr>
+          <tr>
+            <td>第二段</td>
+            <td>🌸 🟣 🔵</td>
+            <td><strong class="label">核心意象:</strong>以「烏黑陶瓷碗」作完美標尺；外觀的無暇與內在的單色形成反差。</td>
+          </tr>
+          <tr>
+            <td>第三段</td>
+            <td>🟣 🌸</td>
+            <td><strong class="label">比喻說理:</strong>「已知路線的迷宮」具象化完美主義的窒息；對比安全與滯色。</td>
+          </tr>
+          <tr>
+            <td>第四段</td>
+            <td>🟣 🟢</td>
+            <td><strong class="label">轉折設計:</strong>事件性破碎引發內心鬆動；「星芒」細節為後文金線伏筆。</td>
+          </tr>
+          <tr>
+            <td>第五段</td>
+            <td>🟣 🌸 🔴</td>
+            <td><strong class="label">理念引入:</strong>金繼美學由修復轉為價值重估；提出「色彩源自裂縫」的主張。</td>
+          </tr>
+          <tr>
+            <td>第六段</td>
+            <td>🟣 🌸 🟡</td>
+            <td><strong class="label">行動落地:</strong>描寫修補手感與光線細節；以情感對比凸顯「暢快」的解放。</td>
+          </tr>
+          <tr>
+            <td>第七段</td>
+            <td>🟣 🌸</td>
+            <td><strong class="label">價值辯證:</strong>「完整≠圓滿」「破碎≠終局」完成命題轉化。</td>
+          </tr>
+          <tr>
+            <td>第八段</td>
+            <td>🟣 🌸 🔴</td>
+            <td><strong class="label">對比深化:</strong>「遮蔽/彰顯」兩種修復哲學對照，延伸至自律定義重寫。</td>
+          </tr>
+          <tr>
+            <td>第九段</td>
+            <td>🟡 🌸 🔵</td>
+            <td><strong class="label">首尾呼應:</strong>回扣優績社會下的個人選擇，完成「色彩」母題閉環。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>2. 精華句段整理（附註分析）</h3>
+      <ul>
+        <li><strong class="label">修辭典範:</strong>「金線在陽光下蜿蜒生長，像把沉默的黑，慢慢染出層次。」
+          <br><span class="muted">分析：</span>擬物+動態視覺強化「色彩生成」過程，將抽象情緒落地為可視畫面。</li>
+        <li><strong class="label">比喻說理:</strong>「灰暗不是灰塵，而是心牆投下的影子。」
+          <br><span class="muted">分析：</span>由外物（灰塵）轉入內因（心牆），完成責源轉移，提升思辨力度。</li>
+        <li><strong class="label">結構標竿:</strong>「完整不等於圓滿，破碎也不必等於終局。」
+          <br><span class="muted">分析：</span>對稱句式承載辯證核心，利於段落收束與中心論旨定錨。</li>
+        <li><strong class="label">意象升華:</strong>「或許，色彩恰恰誕生於裂縫。」
+          <br><span class="muted">分析：</span>以母題名詞「色彩」與觸發源「裂縫」綁定，形成高辨識度主題句。</li>
+      </ul>
+
+      <h3>3. 考評準則解說（內容・語言・組織）</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>評分範疇</th>
+            <th>達標要點</th>
+            <th>範文表現</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>內容</td>
+            <td><strong class="label">切題深刻:</strong>圍繞「不完美→添色彩」的經歷、領悟與價值重估；事件/理念雙線交織。</td>
+            <td>以「破碎—修補—重生」三幕，完成主旨推進與哲思轉化。</td>
+          </tr>
+          <tr>
+            <td>語言</td>
+            <td><strong class="label">精煉多變:</strong>動態描寫與比喻說理兼具；關鍵詞運用準確（如「精神自囚」「裂處逢生」）。</td>
+            <td>句式節奏有快慢層次；關鍵句承載論旨，避免空泛說教。</td>
+          </tr>
+          <tr>
+            <td>組織</td>
+            <td><strong class="label">起承轉合:</strong>事件轉折清晰；意象主線貫穿；首尾以「色彩」母題回收。</td>
+            <td>詳略得當，情節推進與概念深化交互，形成穩定結構骨架。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>4. 專家評述點評（亮點與改進）</h3>
+      <ul>
+        <li><strong class="label">亮點：</strong>核心意象統攝全篇，「烏黑↔金線」視覺對比強；比喻說理避免空泛，落地於可感知細節。</li>
+        <li><strong class="label">亮點：</strong>事件性轉折自然，情感波動有鋪墊；理念引入不生硬，完成「修復哲學」的敘事化。</li>
+        <li><strong class="label">改進：</strong>可增一則具體職場場景，展示完美主義的代價與關係張力，提升取材面向的廣度。</li>
+        <li><strong class="label">改進：</strong>結尾可加入一行微小行動承諾（如調整日程容錯），把價值重估延伸至可持續實踐。</li>
+      </ul>
+
+      <h3>5. 「範文引路」四步法教學設計</h3>
+      <div class="grid">
+        <div class="card">
+          <span class="badge">🔍 細讀分析</span>
+          <ul>
+            <li><strong class="label">母題追蹤：</strong>標記全篇「色彩語彙」軌跡（灰暗→金線→光譜）。</li>
+            <li><strong class="label">意象圖譜：</strong>繪製「碗/迷宮/金線」三意象的關聯圖，標示功能與轉折點。</li>
+            <li><strong class="label">辯證抽取：</strong>摘錄含「≠」或對稱結構的命題句，歸納哲思核心。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge">✍️ 模仿練習</span>
+          <ul>
+            <li><strong class="label">句式仿寫：</strong>以「拼圖」為喻，完成「缺口→完整新義」的比喻說理句。</li>
+            <li><strong class="label">段落重組：</strong>仿寫第六段的「觸覺+光線」雙重描寫，練習感官交織。</li>
+            <li><strong class="label">命題化收束：</strong>為段尾設計一行高辨識度主題句，完成段落定錨。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge">🔄 對比學習</span>
+          <ul>
+            <li><strong class="label">美學對讀：</strong>「金繼」（彰顯裂痕）vs「完美掩補」（遮蔽裂痕）兩種修復觀的文本呈現差異。</li>
+            <li><strong class="label">風格對照：</strong>簡約派（留白敘述）與哲思派（概念深化）各寫一段「裂痕」，比較張力與說服力。</li>
+            <li><strong class="label">語域轉換：</strong>同一意象在敘事/議論語域的功能差異，練習跨體例表達。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge">🎨 創新應用</span>
+          <ul>
+            <li><strong class="label">場景延伸：</strong>設計「瑕疵品拍賣會」情境，以敘事呈現「不完美的市場價值」。</li>
+            <li><strong class="label">符號網絡：</strong>為個人作品建立「意象—色彩—情感」三層標記，形成可迭代創作系統。</li>
+            <li><strong class="label">行動承諾：</strong>為「自我容錯」制定一條可衡量的微行動（如日程留白10%）。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>✨ 延伸練習與教學資源</h2>
+      <h3>延伸練習題：修復 × 成長 隱喻創作</h3>
+      <p><strong class="label">題目：</strong>以「被重新拼貼的海報」為核心意象，描寫主角如何從一次挫敗中重新認識自己。</p>
+      <ul>
+        <li><strong class="label">細節提示：</strong>加入「膠水殘痕」「重疊邊角」「色塊錯位」三類視覺元素。</li>
+        <li><strong class="label">思考引導：</strong>重建是否等同回復原狀？還是一次美學重塑與價值重估？</li>
+      </ul>
+
+      <h3>範文風格對照：簡約派 vs 哲思派</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>分類</th>
+            <th>範文特徵</th>
+            <th>寫作優勢</th>
+            <th>建議情境</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>簡約派</td>
+            <td>用意象講故事，語言凝練，留白充足</td>
+            <td>易引發情感共鳴，敘述張力強</td>
+            <td>開頭破題、情感表達類題目</td>
+          </tr>
+          <tr>
+            <td>哲思派</td>
+            <td>段段有論，抽象思維深化主題</td>
+            <td>思辨力強，層次分明</td>
+            <td>議論/反思型題目與結尾升華</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>色彩標示系統應用教學設計</h3>
+      <ul>
+        <li><strong class="label">活動步驟：</strong>挑選作品→標記「情緒/物品/哲思」詞語→賦色→繪製三層關係圖。</li>
+        <li><strong class="label">教學目的：</strong>從「用詞」進階至「語義架構」與「情境轉化」，提升主題駕馭力。</li>
+      </ul>
+
+      <blockquote>
+        <strong>專家提點：</strong>高分的意象經營不取決於數量，而在於是否形成隱性骨架；哲思轉化切忌直白說教，讓讀者在具體行動與細節中自然抵達領悟。
+      </blockquote>
+    </div>
+
+    <div class="hr"></div>
+    <p class="mono">版本：v1.0 ｜ 版式設計：Web 專家 | 內容定位：中文科寫作及評估專家</p>
+  </div>
+</body>
+</html>
